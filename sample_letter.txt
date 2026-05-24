@@ -1,0 +1,2 @@
+Confidential: This is a sample exam letter or secure message.
+Use it to test encryption and stego features.
